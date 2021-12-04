@@ -15,6 +15,14 @@ _The vagrant VM is used for solo-builder and the Artoo builder (tup).  The instr
  * `$ sudo apt-get install virtualbox`
  * `$ sudo apt-get install vagrant`
 
+*** ubuntu users - if you have trouble getting 'vagrant up' to run, you might need a newer version..
+* sudo apt update
+* curl -O https://releases.hashicorp.com/vagrant/2.2.19/vagrant_2.2.19_x86_64.deb
+* sudo apt install ./vagrant_2.2.19_x86_64.deb
+* vagrant plugin repair
+* vagrant plugin expunge --reinstall
+* then re-try 'vagrant up'
+
 ### Initialize The VM ###
 
 `$ vagrant up` from the root of root of the OpenSolo repo directory (windows command prompt or Ubuntu terminal). The vagrant VM will create itself. Scripts will run to install all the required packages in the VM. This will take approx 30 minutes on a typical internet connection. Once complete, you will be returned to the command prompt.

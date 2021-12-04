@@ -38,5 +38,5 @@ The following vagrant commands are available and useful. From the root of root o
 
 ### Executing Builds ###
 
- * Visit [solo-builder](../master/solo-builder) for steps to build the complete copter and controller firmware
+ * Visit [solo-builder](https://github.com/OpenSolo/OpenSolo/wiki/Solo-Builder) for steps to build the complete copter and controller firmware
  * Visit [artoo](../master/artoo) for steps to build just the Artoo STM32 firmware

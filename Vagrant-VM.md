@@ -27,6 +27,8 @@ _The vagrant VM is used for solo-builder and the Artoo builder (tup).  The instr
 
 `$ vagrant up` from the root of root of the OpenSolo repo directory (windows command prompt or Ubuntu terminal). The vagrant VM will create itself. Scripts will run to install all the required packages in the VM. This will take approx 30 minutes on a typical internet connection. Once complete, you will be returned to the command prompt.
 
+TIP: For dev's who have used these instructions this prior to the 5th Dec 2021, you should do a 'vagrant destroy' once *after* this date, prior to doing 'vagrant up', as your vagrant VM will be too-old to work and need re-build.
+
 ### Vagrant VM Control ###
 
 The following vagrant commands are available and useful. From the root of root of the OpenSolo repo directory (windows command prompt or Ubuntu terminal): 

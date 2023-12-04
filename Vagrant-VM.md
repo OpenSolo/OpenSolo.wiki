@@ -1,7 +1,7 @@
 # Open Solo Vagrant VM #
 The solo-builder and Artoo STM32 builder both operate with Open Solo's vagrant virtual machine (VM).
 
-You must use the vagrant virtual machine, which will have everything configured by script. We can assure you with 100% confidence that trying to run the builders naively on your own Linux machine or otherwise outside of this vagrant VM will not work.  The vagrant VM is configured to have all required packages, and uses Ubuntu 14.04.  Nothing newer will work.  Do not attempt to upgrade the Vagrant VM, even if it suggests you do so.  Everything will explode.
+You must use the vagrant virtual machine, which will have everything configured by script. We can assure you with 100% confidence that trying to run the builders naively on your own Linux machine or otherwise outside of this vagrant VM will not work.  The vagrant VM is configured to have all required packages, and uses Ubuntu 14.04.  Nothing newer will work.  Do not attempt to upgrade the Vagrant VM, even if it suggests you do so.  Everything will explode. Your *host* OS can be windows or ubuntu, or anything that runs virtualbox,git,vagrant. OSX might work, but its not documented here yet.
 
 _The vagrant VM is used for solo-builder and the Artoo builder (tup).  The instructions for both will reference this readme for initial VM setup._
 

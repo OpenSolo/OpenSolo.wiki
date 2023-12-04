@@ -23,7 +23,7 @@ _The vagrant VM is used for solo-builder and the Artoo builder (tup).  The instr
 * vagrant plugin expunge --reinstall
 * then re-try 'vagrant up'
 
-### get the main codebase ###
+### get the main codebase [ if you haven't already cloned the repo ]###
  * `$ git clone https://github.com/OpenSolo/OpenSolo`
  * `$ cd OpenSolo`
 

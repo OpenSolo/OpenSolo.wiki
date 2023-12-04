@@ -26,7 +26,9 @@ _The vagrant VM is used for solo-builder and the Artoo builder (tup).  The instr
 
 ### get the main codebase [ if you haven't already cloned the repo ]###
 Under linux , open a terminal window then..
+
 Under windows, you should open 'Git BASH' and then run theese commands..
+
  and it looks like this:
  * `$ git clone https://github.com/OpenSolo/OpenSolo`
  * `$ cd OpenSolo`

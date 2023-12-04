@@ -23,6 +23,10 @@ _The vagrant VM is used for solo-builder and the Artoo builder (tup).  The instr
 * vagrant plugin expunge --reinstall
 * then re-try 'vagrant up'
 
+### get the main codebase ###
+git clone https://github.com/OpenSolo/OpenSolo
+cd OpenSolo
+
 ### Initialize The VM ###
 
 `$ vagrant up` from the root of root of the OpenSolo repo directory (windows command prompt or Ubuntu terminal). The vagrant VM will create itself. Scripts will run to install all the required packages in the VM. This will take approx 30 minutes on a typical internet connection. Once complete, you will be returned to the command prompt.

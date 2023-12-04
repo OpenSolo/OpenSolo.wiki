@@ -24,8 +24,8 @@ _The vagrant VM is used for solo-builder and the Artoo builder (tup).  The instr
 * then re-try 'vagrant up'
 
 ### get the main codebase ###
-git clone https://github.com/OpenSolo/OpenSolo
-cd OpenSolo
+ * `$ git clone https://github.com/OpenSolo/OpenSolo`
+ * `$ cd OpenSolo`
 
 ### Initialize The VM ###
 

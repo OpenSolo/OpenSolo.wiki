@@ -10,6 +10,7 @@ _The vagrant VM is used for solo-builder and the Artoo builder (tup).  The instr
 ***Windows Users*** download and install the following if you don't already have them:
 * Virtual Box: https://www.virtualbox.org/wiki/Downloads
 * Vagrant: https://www.vagrantup.com/downloads.html
+* Git - eg https://gitforwindows.org/ 
   
  ***Ubuntu Users*** install the following packages if you don't already have them:
  * `$ sudo apt-get install virtualbox`
@@ -24,8 +25,12 @@ _The vagrant VM is used for solo-builder and the Artoo builder (tup).  The instr
 * then re-try 'vagrant up'
 
 ### get the main codebase [ if you haven't already cloned the repo ]###
+Under linux , open a terminal window then..
+Under windows, you should open 'Git BASH' and then run theese commands..
+ and it looks like this:
  * `$ git clone https://github.com/OpenSolo/OpenSolo`
  * `$ cd OpenSolo`
+
 
 ### Initialize The VM ###
 
